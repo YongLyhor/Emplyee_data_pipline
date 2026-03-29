@@ -1,0 +1,40 @@
+version: '3.8'
+
+services:
+  # FastAPI Backend
+  backend:
+    build: 
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: employee_backend
+    environment:
+      DATABASE_URL: mysql+pymysql://root:37937911@host.docker.internal:3306/employee_data
+      DEBUG: true
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend:/app
+      - ./logs/backend:/app/logs
+    networks:
+      - employee_network
+    restart: unless-stopped
+    
+  # Frontend Dashboard
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: employee_frontend
+    ports:
+      - "80:80"
+    volumes:
+      - ./frontend:/usr/share/nginx/html
+    networks:
+      - employee_network
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+networks:
+  employee_network:
+    driver: bridge

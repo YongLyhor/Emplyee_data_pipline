@@ -1,0 +1,379 @@
+/* Responsive Styles */
+
+/* Large screens (desktops) */
+@media (min-width: 1200px) {
+  .container-fluid {
+    max-width: 1400px;
+    margin: 0 auto;
+  }
+  
+  .dashboard-title {
+    font-size: 2.5rem;
+  }
+  
+  .stats-number {
+    font-size: 3.5rem;
+  }
+}
+
+/* Medium screens (tablets) */
+@media (max-width: 991.98px) {
+  .chart-section {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  
+  .stats-grid {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+  }
+  
+  .summary-cards {
+    grid-template-columns: 1fr;
+  }
+  
+  .quick-actions {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  }
+  
+  .navbar-nav {
+    margin-top: 1rem;
+  }
+  
+  .navbar-nav .nav-link {
+    padding: 0.75rem 1rem !important;
+    margin: 0.25rem 0;
+  }
+}
+
+/* Small screens (phones) */
+@media (max-width: 767.98px) {
+  body {
+    padding-top: 60px;
+  }
+  
+  .container-fluid {
+    padding: 0 1rem;
+  }
+  
+  .dashboard-title {
+    font-size: 1.75rem;
+    text-align: center;
+  }
+  
+  .dashboard-subtitle {
+    text-align: center;
+    font-size: 0.9rem;
+  }
+  
+  /* Stack stats vertically on mobile */
+  .stats-grid {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+  
+  .stats-card .card-body {
+    padding: 1rem;
+  }
+  
+  .stats-number {
+    font-size: 2rem;
+  }
+  
+  /* Mobile table */
+  .table-responsive {
+    border-radius: var(--border-radius);
+  }
+  
+  .employee-table {
+    font-size: 0.875rem;
+  }
+  
+  .employee-photo {
+    width: 30px;
+    height: 30px;
+  }
+  
+  /* Hide less important columns on mobile */
+  .table th:nth-child(5),
+  .table td:nth-child(5),
+  .table th:nth-child(6),
+  .table td:nth-child(6) {
+    display: none;
+  }
+  
+  /* Mobile modal */
+  .modal-dialog {
+    margin: 1rem;
+    max-width: none;
+  }
+  
+  .modal-body {
+    padding: 1rem;
+  }
+  
+  /* Mobile filters */
+  .filter-row {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+  
+  .filter-actions {
+    justify-content: stretch;
+  }
+  
+  .filter-actions .btn {
+    flex: 1;
+  }
+  
+  /* Mobile charts */
+  .chart-body {
+    height: 250px;
+    padding: 1rem;
+  }
+  
+  /* Mobile activity feed */
+  .activity-item {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1rem;
+  }
+  
+  .activity-icon {
+    margin-right: 0;
+    margin-bottom: 0.5rem;
+  }
+  
+  .activity-time {
+    text-align: left;
+    min-width: auto;
+    margin-top: 0.25rem;
+  }
+  
+  /* Mobile navigation improvements */
+  .navbar-toggler {
+    border: none;
+    padding: 0.25rem 0.5rem;
+  }
+  
+  .navbar-toggler:focus {
+    box-shadow: none;
+  }
+  
+  /* Mobile pagination */
+  .pagination {
+    margin: 1rem 0;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  
+  .pagination .page-link {
+    padding: 0.5rem 0.75rem;
+    font-size: 0.875rem;
+    margin: 0.125rem;
+  }
+  
+  /* Mobile form improvements */
+  .form-control {
+    font-size: 16px; /* Prevents zoom on iOS */
+  }
+  
+  .btn {
+    padding: 0.75rem 1rem;
+    font-size: 0.9rem;
+  }
+  
+  .btn-sm {
+    padding: 0.5rem 0.75rem;
+    font-size: 0.8rem;
+  }
+}
+
+/* Extra small screens */
+@media (max-width: 575.98px) {
+  .dashboard-header {
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+  }
+  
+  .section {
+    margin-bottom: 1rem;
+  }
+  
+  .card {
+    margin-bottom: 1rem;
+  }
+  
+  .card-body {
+    padding: 1rem;
+  }
+  
+  .card-header {
+    padding: 0.75rem 1rem;
+  }
+  
+  /* Very compact stats on tiny screens */
+  .stats-card h3 {
+    font-size: 1.5rem;
+  }
+  
+  .stats-card h5 {
+    font-size: 0.85rem;
+  }
+  
+  /* Hide employee images on very small screens */
+  .table th:nth-child(1),
+  .table td:nth-child(1) {
+    display: none;
+  }
+  
+  /* Compact action buttons */
+  .action-buttons .btn {
+    padding: 0.125rem 0.375rem;
+    font-size: 0.7rem;
+    margin: 0 1px;
+  }
+  
+  /* Single column layout for summary cards */
+  .summary-cards {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+  
+  /* Stack quick actions vertically */
+  .quick-actions {
+    grid-template-columns: 1fr;
+  }
+  
+  .quick-action {
+    padding: 1rem;
+  }
+  
+  .quick-action-icon {
+    font-size: 1.5rem;
+  }
+}
+
+/* Landscape orientation adjustments */
+@media (max-width: 991.98px) and (orientation: landscape) {
+  body {
+    padding-top: 60px;
+  }
+  
+  .dashboard-header {
+    margin-bottom: 1rem;
+  }
+  
+  .stats-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.75rem;
+  }
+  
+  .chart-section {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Print styles */
+@media print {
+  .navbar,
+  .modal,
+  .toast,
+  .btn,
+  .action-buttons {
+    display: none !important;
+  }
+  
+  body {
+    padding-top: 0;
+    background: white;
+  }
+  
+  .card {
+    box-shadow: none;
+    border: 1px solid #ddd;
+    break-inside: avoid;
+  }
+  
+  .section {
+    display: block !important;
+  }
+  
+  .table {
+    font-size: 12px;
+  }
+  
+  .employee-photo {
+    width: 25px;
+    height: 25px;
+  }
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  .card {
+    border: 2px solid #000;
+  }
+  
+  .table th {
+    border-bottom: 2px solid #000;
+  }
+  
+  .btn {
+    border: 2px solid currentColor;
+  }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  
+  .loading-placeholder {
+    animation: none;
+    background: #f0f0f0;
+  }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --light-color: #212529;
+    --dark-color: #f8f9fa;
+  }
+  
+  body {
+    background-color: #1a1a1a;
+    color: #f8f9fa;
+  }
+  
+  .card {
+    background-color: #2d3748;
+    color: #f8f9fa;
+  }
+  
+  .table {
+    color: #f8f9fa;
+  }
+  
+  .table-dark {
+    background-color: #1a202c;
+  }
+  
+  .form-control {
+    background-color: #2d3748;
+    border-color: #4a5568;
+    color: #f8f9fa;
+  }
+  
+  .form-control:focus {
+    background-color: #2d3748;
+    border-color: var(--primary-color);
+    color: #f8f9fa;
+  }
+}
