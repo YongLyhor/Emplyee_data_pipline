@@ -30,13 +30,7 @@ A streamlined employee data management system with FastAPI backend and professio
 
 ## 🚀 Quick Start
 
-### 1. Local MySQL Setup
-Ensure MySQL is running on your local machine:
-- Host: localhost
-- Port: 3306 
-- Username: root
-- Password: 37937911
-- Create database: `employee_data`
+
 
 ### 2. Clone and Navigate
 ```bash
@@ -47,7 +41,7 @@ cd "Employee Data Pipeline"
 MYSQL_PASSWORD=37937911
 
 # FastAPI Configuration
-DATABASE_URL=mysql+pymysql://employee_user:37937911@mysql:3306/employee_data
+
 
 ```bash
 docker-compose up -d
