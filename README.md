@@ -37,8 +37,7 @@ A streamlined employee data management system with FastAPI backend and professio
 cd "Employee Data Pipeline"
 ```
 
-### 3. Start Services
-MYSQL_PASSWORD=37937911
+
 
 # FastAPI Configuration
 
